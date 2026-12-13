@@ -21,7 +21,7 @@ Welcome to my GitHub profile! I am a passionate Data Science student at the **Un
 ---
 
 ### 🌐 Connect with Me
-- **LinkedIn:** [Faizan Tauheed](https://www.linkedin.com) *(Update with your custom profile link)*
+- **LinkedIn:** [Faizan Toheed](https://www.linkedin.com/in/faizan-toheed-120402447/)
 - **University:** University of Management and Technology (UMT)
 
 ⭐️ *Feel free to check out my repositories and connect with me!*
